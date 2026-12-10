@@ -1,0 +1,1477 @@
+{
+  "settings": {
+    "_id": "siteSettings",
+    "_type": "settings",
+    "status": "draft",
+    "name": "Dr. Richard P. Himmer",
+    "legalName": "Dr. Richard P. Himmer",
+    "menu": [
+      {
+        "_key": "e6175081267a",
+        "label": "Speaking",
+        "target": "page:speaking"
+      },
+      {
+        "_key": "359251f9cf0b",
+        "label": "Consulting",
+        "target": "page:consulting"
+      },
+      {
+        "_key": "1b7e5ba68cca",
+        "label": "Books",
+        "target": "page:books"
+      },
+      {
+        "_key": "489adc85be2b",
+        "label": "Courses",
+        "target": "page:courses"
+      },
+      {
+        "_key": "d9d268c79708",
+        "label": "Watch and Read",
+        "target": "page:watch-and-read"
+      },
+      {
+        "_key": "279fbefd4b0b",
+        "label": "About",
+        "target": "page:about"
+      },
+      {
+        "_key": "958622d55eb6",
+        "label": "Contact",
+        "target": "page:contact"
+      }
+    ],
+    "footerLinks": [
+      {
+        "_key": "dc450397686d",
+        "label": "IamPrewired.com",
+        "note": "Life balance, marriage, communication",
+        "href": "https://iamprewired.com"
+      },
+      {
+        "_key": "342d1f8894d8",
+        "label": "HimmerCenter.com",
+        "note": "Leadership, sales and every course",
+        "href": "https://himmercenter.com"
+      },
+      {
+        "_key": "70bf3c23bf35",
+        "label": "YourEncoreYears.com",
+        "note": "Retirement",
+        "href": "https://yourencoreyears.com"
+      }
+    ],
+    "footerText": [
+      "Your email address is used only to send you the weekly letter. The list is never sold, and you can leave any time."
+    ],
+    "emailConsent": "One idea, one question, one assignment, once a week. The list is never sold, and you can leave any time.",
+    "openItems": [
+      "Look: colors are a toned-down Miami Dolphins set (deep teal, dark orange, navy), chosen by Sam. Fonts are the live IamPrewired.com ones (Newsreader and Figtree); Richard's brief names Crimson Pro and Inter. Richard to confirm both.",
+      "The name for the copyright line (a business name, if there is one) is MISSING.",
+      "The privacy note in the footer is draft wording. Richard to supply or approve it.",
+      "YouTube channel and podcast links for the footer are MISSING.",
+      "Only the home page is built. Menu items for pages not yet built show in grey."
+    ]
+  },
+  "pages": [
+    {
+      "_id": "page-about",
+      "_type": "page",
+      "name": "About",
+      "slug": {
+        "_type": "slug",
+        "current": "about"
+      },
+      "pageType": "info",
+      "title": "About | Dr. Richard P. Himmer",
+      "description": "The story and credentials of Dr. Richard P. Himmer.",
+      "blocks": [
+        {
+          "_key": "78e4253b9ecd",
+          "_type": "heroAction",
+          "eyebrow": "About",
+          "headline": "Dr. Richard P. Himmer",
+          "subhead": "Speaker, consultant and coach to teams and organizations, and the author of six books on how people change.",
+          "align": "center",
+          "backdrop": "layers",
+          "image": {
+            "_type": "image",
+            "seedFile": "richard-portrait.jpg"
+          },
+          "image_alt": "Dr. Richard P. Himmer"
+        },
+        {
+          "_key": "c5b4af1c5f74",
+          "_type": "prose",
+          "heading": "The story",
+          "body": [
+            "The October 2008 story goes here, in first person, in about four paragraphs."
+          ],
+          "missing": [
+            "The story, written by Richard in first person, about four paragraphs."
+          ]
+        },
+        {
+          "_key": "61a67b2b8600",
+          "_type": "keyFacts",
+          "heading": "The dates",
+          "rows": [
+            {
+              "_key": "44a95279b233",
+              "label": "October 2008",
+              "value": "The awareness."
+            },
+            {
+              "_key": "2de07df1208f",
+              "label": "March 2011",
+              "value": "School."
+            },
+            {
+              "_key": "f15a302ebb9e",
+              "label": "2012",
+              "value": "The full exit."
+            }
+          ],
+          "missing": [
+            "The dates are exact, as the outline requires. They may read better inside the story than as a list; Richard to decide."
+          ]
+        },
+        {
+          "_key": "fbbb52a00afc",
+          "_type": "prose",
+          "heading": "The work since",
+          "body": [
+            "One paragraph on what Dr. Himmer does now, and for whom, goes here."
+          ],
+          "missing": [
+            "One paragraph from Richard on what he does now and for whom."
+          ]
+        },
+        {
+          "_key": "e08462d5f8e6",
+          "_type": "points",
+          "heading": "Credentials",
+          "across": true,
+          "items": [
+            {
+              "_key": "0da00c623b39",
+              "title": "PhD",
+              "body": "Workplace bullying and emotional intelligence."
+            },
+            {
+              "_key": "c9da614e2e12",
+              "title": "Master's degree"
+            },
+            {
+              "_key": "f0682740978f",
+              "title": "MBA"
+            },
+            {
+              "_key": "47ecdb60fd86",
+              "title": "29 years in financial services"
+            },
+            {
+              "_key": "72b056b8c1f5",
+              "title": "EQ-i 2.0 and Harrison certifications"
+            },
+            {
+              "_key": "3de84b3a46ee",
+              "title": "Six books"
+            },
+            {
+              "_key": "d551e11e27ed",
+              "title": "175 podcast episodes"
+            },
+            {
+              "_key": "fcf0233ba6e0",
+              "title": "The Kiplinger column"
+            }
+          ],
+          "missing": [
+            "The subject of the master's degree, and where each degree is from, if Richard wants them shown."
+          ]
+        },
+        {
+          "_key": "ae7899728f56",
+          "_type": "prose",
+          "heading": "Home",
+          "body": [
+            "Dr. Himmer lives in Georgetown, Texas, with his wife, Cheri."
+          ],
+          "missing": [
+            "One or two lines about home, in Richard's words."
+          ]
+        },
+        {
+          "_key": "4088595c4b59",
+          "_type": "linkCards",
+          "heading": "Work with Dr. Himmer",
+          "columns": 2,
+          "items": [
+            {
+              "_key": "08e8a68b32f9",
+              "title": "Speaking",
+              "body": "Keynotes and workshops.",
+              "link_label": "See the topics",
+              "link_target": "page:speaking"
+            },
+            {
+              "_key": "d5525bae5d0e",
+              "title": "Consulting",
+              "body": "Training and coaching for teams and organizations.",
+              "link_label": "See services and fees",
+              "link_target": "page:consulting"
+            }
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "_key": "7b8a06f0a051",
+          "text": "Speaker, consultant and coach to teams and organizations, and the author of six books on how people change.",
+          "source": "Richard's outline, Page 1: Home, Opening."
+        },
+        {
+          "_key": "862e9d688639",
+          "text": "October 2008 was the awareness, March 2011 was school, 2012 was the full exit.",
+          "source": "Richard's outline, Page 6: About, The story."
+        },
+        {
+          "_key": "45bf70aa9695",
+          "text": "Every credential listed.",
+          "source": "Richard's outline, Page 6: About, Credentials."
+        },
+        {
+          "_key": "bafb5e753712",
+          "text": "Georgetown, Texas, and Cheri.",
+          "source": "Richard's outline, Page 6: About, Home."
+        }
+      ],
+      "openItems": [
+        "About: his name is written \"Dr. Richard P. Himmer\" throughout, never with \"PhD\" after it. \"PhD\" appears once, as the name of the degree in the credentials list."
+      ]
+    },
+    {
+      "_id": "page-books",
+      "_type": "page",
+      "name": "Books",
+      "slug": {
+        "_type": "slug",
+        "current": "books"
+      },
+      "pageType": "info",
+      "title": "Books | Dr. Richard P. Himmer",
+      "description": "The six books by Dr. Richard P. Himmer and where to find each one.",
+      "blocks": [
+        {
+          "_key": "d066c0279a1a",
+          "_type": "heroAction",
+          "eyebrow": "Books",
+          "headline": "Six books on how people change.",
+          "subhead": "Prewired is the foundation. Each of the others applies it to one part of life.",
+          "align": "center",
+          "backdrop": "layers"
+        },
+        {
+          "_key": "39646430bcd8",
+          "_type": "linkCards",
+          "heading": "The books",
+          "columns": 2,
+          "items": [
+            {
+              "_key": "5a3a4acc2676",
+              "label": "Life balance",
+              "title": "Prewired",
+              "body": "Coming January 2027.",
+              "link_label": "Go to IamPrewired.com",
+              "link_target": "https://iamprewired.com"
+            },
+            {
+              "_key": "06991a0b31ec",
+              "label": "Marriage",
+              "title": "The Same Fight",
+              "body": "Coming February 2027.",
+              "link_label": "Go to IamPrewired.com",
+              "link_target": "https://iamprewired.com"
+            },
+            {
+              "_key": "8d76c609414a",
+              "label": "Communication",
+              "title": "Found",
+              "body": "Coming March 2027.",
+              "link_label": "Go to IamPrewired.com",
+              "link_target": "https://iamprewired.com"
+            },
+            {
+              "_key": "3b204dbaf44a",
+              "label": "Leadership",
+              "title": "Listen & Lead",
+              "body": "Available now. It will be retired when Listen & Lead 2.0 comes out.",
+              "link_label": "Buy on Amazon",
+              "link_target": "https://www.amazon.com/dp/B0HQNTMLBG",
+              "cover_image": {
+                "_type": "image",
+                "seedFile": "cover-listen-and-lead-2.jpg"
+              },
+              "cover_alt": "Cover of Listen & Lead, 2nd edition"
+            },
+            {
+              "_key": "caace68c9140",
+              "label": "Leadership",
+              "title": "Listen & Lead 2.0",
+              "body": "Coming July 2027. It replaces Listen & Lead when it is out.",
+              "link_label": "Go to HimmerCenter.com",
+              "link_target": "https://himmercenter.com"
+            },
+            {
+              "_key": "ef48254c4feb",
+              "label": "Leadership",
+              "title": "Models & Definitions",
+              "body": "For clients only. Contact Dr. Himmer.",
+              "link_label": "Contact Dr. Himmer",
+              "link_target": "page:contact"
+            },
+            {
+              "_key": "b05e07e85aba",
+              "label": "Retirement",
+              "title": "Your Encore Years",
+              "body": "Available now.",
+              "link_label": "Buy on Amazon",
+              "link_target": "https://www.amazon.com/dp/B0HSPL11YP",
+              "cover_image": {
+                "_type": "image",
+                "seedFile": "cover-your-encore-years.jpg"
+              },
+              "cover_alt": "Cover of Your Encore Years"
+            }
+          ],
+          "missing": [
+            "Covers for Prewired, The Same Fight, Found, Listen & Lead 2.0 and Models & Definitions. Richard said on 2026-12-08 he will send covers and the two sentences per book.",
+            "Richard went through this page on 2026-12-08: the cover and the Amazon page are Listen & Lead 1.0; 2.0 has no cover yet and is July 2027; The Same Fight is February 2027; Found is March 2027; Models & Definitions is not going on Amazon, is being rewritten at about double the length as a workbook, and is for clients only.",
+            "Both covers print the name as \"Richard P. Himmer, PhD\". Richard's rule for the site is \"Dr. Richard P. Himmer\", never with PhD after it. The covers are shown as they are.",
+            "Two sentences about each book, in Richard's words.",
+            "Listen & Lead and Your Encore Years go straight to Amazon (links from Sam, 2026-12-08). The outline sends each button to the book's own site first; switch back once those sites are rebuilt.",
+            "The page says six books and now lists seven, because both Listen & Lead editions are shown. Richard counts six.",
+            "Books not yet out need a \"Tell me when it is out\" link that signs the reader up, tagged with that book. It waits on the email service.",
+            "Each button should open that book's own page. Those pages are not built, so each goes to the site's front page."
+          ]
+        },
+        {
+          "_key": "2043adf60979",
+          "_type": "prose",
+          "heading": "How the books fit together",
+          "body": [
+            "Prewired is the foundation, and each of the other books applies it to one part of life."
+          ],
+          "missing": [
+            "One short paragraph from Richard on how the books fit together, so a reader who finishes one knows which to pick up next."
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "_key": "6d7634275940",
+          "text": "Six books on how people change.",
+          "source": "Richard's outline, Page 1: Home, Opening."
+        },
+        {
+          "_key": "96e0b89e8940",
+          "text": "Prewired is the foundation, and the others each apply it to one part of life.",
+          "source": "Richard's outline, Page 4: Books, the paragraph below the table."
+        },
+        {
+          "_key": "d28d935b49cc",
+          "text": "Each title, topic, status and home site.",
+          "source": "Richard's outline, Page 4: Books, the table, with Listen & Lead 2.0 as coming soon (Sam, 2026-12-08). Listen & Lead and Your Encore Years are shown as available because Sam supplied their Amazon pages (2026-12-08)."
+        }
+      ],
+      "openItems": [
+        "Books: both Listen & Lead editions are listed until 2.0 is out, then 1.0 comes off (Sam, 2026-12-08)."
+      ]
+    },
+    {
+      "_id": "page-consulting-thanks",
+      "_type": "page",
+      "name": "Consulting thanks",
+      "slug": {
+        "_type": "slug",
+        "current": "consulting-thanks"
+      },
+      "pageType": "thank-you",
+      "title": "Thank you",
+      "description": "Your inquiry has been sent.",
+      "blocks": [
+        {
+          "_key": "400a84b38d41",
+          "_type": "confirmationPanel",
+          "heading": "Thank you.",
+          "body": "Your inquiry is on its way to Dr. Himmer.",
+          "missing": [
+            "How soon an inquiry is answered, so this page can say so."
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "_key": "7056b1c711bc",
+          "text": "No factual claims on this page.",
+          "source": "None"
+        }
+      ],
+      "openItems": []
+    },
+    {
+      "_id": "page-consulting",
+      "_type": "page",
+      "name": "Consulting",
+      "slug": {
+        "_type": "slug",
+        "current": "consulting"
+      },
+      "pageType": "info",
+      "title": "Consulting | Dr. Richard P. Himmer",
+      "description": "Training and coaching for teams and organizations, with fees posted in full.",
+      "blocks": [
+        {
+          "_key": "e78ab44b3e05",
+          "_type": "heroAction",
+          "eyebrow": "Consulting",
+          "headline": "Most organizations try to solve a problem they have not yet found.",
+          "subhead": "Dr. Richard P. Himmer trains and coaches leaders and teams inside their own organizations. The fees are posted in full on this page.",
+          "align": "center",
+          "backdrop": "layers",
+          "action_label": "Start a conversation",
+          "action_target": "#form",
+          "missing": [
+            "Richard to confirm the opening sentence. It is his line from the outline, used word for word."
+          ]
+        },
+        {
+          "_key": "cbcbe6f785ea",
+          "_type": "points",
+          "heading": "What Dr. Himmer does",
+          "items": [
+            {
+              "_key": "fb03724f504c",
+              "title": "Emotional intelligence training",
+              "body": "For leaders and teams."
+            },
+            {
+              "_key": "3123109abc59",
+              "title": "Sales training",
+              "body": "Delivered live to a company's own people."
+            },
+            {
+              "_key": "14ed4e977b3e",
+              "title": "Harrison assessments",
+              "body": "With debriefs, for hiring and for developing a team."
+            },
+            {
+              "_key": "3a768ae8c09b",
+              "title": "Team coaching",
+              "body": "For teams and executive teams."
+            }
+          ],
+          "missing": [
+            "Two or three sentences for each of the four, in Richard's words. Only the outline's one line each is used here."
+          ]
+        },
+        {
+          "_key": "630785a205c2",
+          "_type": "numberedSteps",
+          "heading": "How an engagement works",
+          "steps": [
+            {
+              "_key": "7dae1ca4410e",
+              "title": "The first conversation",
+              "body": "Tell Dr. Himmer about your team and what you want to change, using the form on this page."
+            },
+            {
+              "_key": "7d3d9f4e3a55",
+              "title": "The work",
+              "body": "What happens with the team, in Richard's words."
+            },
+            {
+              "_key": "621ea4ab87d6",
+              "title": "The follow-up",
+              "body": "What happens afterward, in Richard's words."
+            }
+          ],
+          "missing": [
+            "The steps of an engagement, three or four, from the first conversation to the follow-up. Steps two and three are stand-ins."
+          ]
+        },
+        {
+          "_key": "7616a8d6628b",
+          "_type": "prose",
+          "heading": "Who he has worked with",
+          "body": [
+            "The kinds of organizations go here, with names where Richard has permission."
+          ],
+          "missing": [
+            "Kinds of organizations Richard has worked with, and any names he has permission to use. Each name needs his approval."
+          ]
+        },
+        {
+          "_key": "e0e561eeb400",
+          "_type": "feeRows",
+          "heading": "Fees",
+          "rows": [
+            {
+              "_key": "d69c45c07120",
+              "label": "Business consulting",
+              "amount": "From $500 an hour"
+            },
+            {
+              "_key": "20d225bcc7b7",
+              "label": "Team session, half day",
+              "amount": "$4,500",
+              "note": "Up to four hours. Preparation included. The minimum for any team session."
+            },
+            {
+              "_key": "3688854fbd30",
+              "label": "Team session, full day",
+              "amount": "$7,500",
+              "note": "Preparation included."
+            },
+            {
+              "_key": "7940041d61f1",
+              "label": "Harrison Assessment",
+              "amount": "$200 a person",
+              "note": "Plus debrief time at $500 an hour."
+            },
+            {
+              "_key": "1a21d61cffb7",
+              "label": "Harrison team report",
+              "amount": "$200"
+            },
+            {
+              "_key": "8dd8225cca87",
+              "label": "Travel",
+              "amount": "$1,500 a travel day",
+              "note": "Expenses at cost."
+            }
+          ],
+          "footnote": "Speaking fees are quoted by event through the Speaking page."
+        },
+        {
+          "_key": "01c6cc4b5517",
+          "_type": "actionBand",
+          "line": "Want your people to learn on their own schedule?",
+          "action_label": "See the courses",
+          "action_target": "https://himmercenter.com",
+          "missing": [
+            "The outline holds the courses line until the first course is open. It is shown here so Richard can see where it goes."
+          ]
+        },
+        {
+          "_key": "e5a553642748",
+          "_type": "inquiryForm",
+          "heading": "Start a conversation",
+          "intro": "Tell Dr. Himmer a little about your team.",
+          "fields": [
+            {
+              "_key": "5e68db4572a8",
+              "name": "name",
+              "label": "Your name"
+            },
+            {
+              "_key": "493114655026",
+              "name": "organization",
+              "label": "Organization"
+            },
+            {
+              "_key": "e11be55f7ad1",
+              "name": "email",
+              "label": "Email address",
+              "kind": "email"
+            },
+            {
+              "_key": "01ac83dcf762",
+              "name": "team_size",
+              "label": "Size of the team"
+            },
+            {
+              "_key": "8cc21864b80a",
+              "name": "change",
+              "label": "What do you want to change?",
+              "kind": "long"
+            }
+          ],
+          "submit_label": "Send",
+          "note": "Your details are used only to answer this inquiry.",
+          "thanks_page": "consulting-thanks",
+          "missing": [
+            "Where the inquiry is sent, and who answers it and how soon.",
+            "The outline lists four fields. Email address is added so there is a way to reply.",
+            "The line under the button is draft wording for Richard to approve."
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "_key": "68a4b63c1c67",
+          "text": "Most organizations try to solve a problem they have not yet found.",
+          "source": "Richard's outline, Page 3: Consulting, Opening."
+        },
+        {
+          "_key": "de3d0119dafd",
+          "text": "The four things he does.",
+          "source": "Richard's outline, Page 3: Consulting, What you do."
+        },
+        {
+          "_key": "85dba7876848",
+          "text": "Every fee and its conditions.",
+          "source": "Richard's outline, Page 3: Consulting, Fees."
+        },
+        {
+          "_key": "3b8fc043e860",
+          "text": "Speaking fees are quoted by event through the Speaking page.",
+          "source": "Richard's outline, Page 3: Consulting, the paragraph under the form."
+        },
+        {
+          "_key": "967b7f5d6065",
+          "text": "Trains and coaches leaders and teams inside their own organizations.",
+          "source": "Richard's outline, Page 1 (training and coaching for teams and organizations) and Page 3 (what you do inside an organization)."
+        }
+      ],
+      "openItems": [
+        "Consulting: nothing on this page offers one-on-one coaching, and no individual rate is shown, as the outline requires."
+      ]
+    },
+    {
+      "_id": "page-contact-thanks",
+      "_type": "page",
+      "name": "Contact thanks",
+      "slug": {
+        "_type": "slug",
+        "current": "contact-thanks"
+      },
+      "pageType": "thank-you",
+      "title": "Thank you",
+      "description": "Your message has been sent.",
+      "blocks": [
+        {
+          "_key": "d3adeec77fc1",
+          "_type": "confirmationPanel",
+          "heading": "Thank you.",
+          "body": "Your message is on its way to Dr. Himmer.",
+          "missing": [
+            "How soon a message is answered, so this page can say so."
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "_key": "b4d081748575",
+          "text": "No factual claims on this page.",
+          "source": "None"
+        }
+      ],
+      "openItems": []
+    },
+    {
+      "_id": "page-contact",
+      "_type": "page",
+      "name": "Contact",
+      "slug": {
+        "_type": "slug",
+        "current": "contact"
+      },
+      "pageType": "info",
+      "title": "Contact | Dr. Richard P. Himmer",
+      "description": "How to reach Dr. Richard P. Himmer about a talk, your organization, a course, or anything else.",
+      "blocks": [
+        {
+          "_key": "90e1925e7b5a",
+          "_type": "heroAction",
+          "eyebrow": "Contact",
+          "headline": "What are you writing about?",
+          "subhead": "Pick the one that fits, and you will land in the right place.",
+          "align": "center",
+          "backdrop": "layers"
+        },
+        {
+          "_key": "1fc483203e5c",
+          "_type": "linkCards",
+          "columns": 3,
+          "items": [
+            {
+              "_key": "1361a0d74b35",
+              "title": "Book a talk",
+              "body": "Ask about a date for your event.",
+              "link_label": "Go to Speaking",
+              "link_target": "page:speaking"
+            },
+            {
+              "_key": "73f5b900c2e1",
+              "title": "Your organization",
+              "body": "Bring Dr. Himmer into your organization.",
+              "link_label": "Go to Consulting",
+              "link_target": "page:consulting"
+            },
+            {
+              "_key": "b08654f90afc",
+              "title": "A course",
+              "body": "A question about a course.",
+              "link_label": "Go to HimmerCenter.com",
+              "link_target": "https://himmercenter.com"
+            }
+          ]
+        },
+        {
+          "_key": "487c2bf13e91",
+          "_type": "inquiryForm",
+          "heading": "Anything else",
+          "fields": [
+            {
+              "_key": "8f9b9bd2a789",
+              "name": "name",
+              "label": "Your name"
+            },
+            {
+              "_key": "d2d103c43836",
+              "name": "email",
+              "label": "Email address",
+              "kind": "email"
+            },
+            {
+              "_key": "300e78cba9e9",
+              "name": "message",
+              "label": "Your message",
+              "kind": "long"
+            }
+          ],
+          "submit_label": "Send",
+          "note": "Your details are used only to answer your message.",
+          "thanks_page": "contact-thanks",
+          "missing": [
+            "Richard to choose: this three-field form, or one email address shown here instead. The outline allows either.",
+            "Where the message is sent, and who answers it."
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "_key": "b6662a65c30b",
+          "text": "The four kinds of inquiry and where each goes.",
+          "source": "Richard's outline, Page 7: Contact."
+        }
+      ],
+      "openItems": [
+        "Contact: nothing on this page offers one-on-one coaching."
+      ]
+    },
+    {
+      "_id": "page-courses-thanks",
+      "_type": "page",
+      "name": "Courses thanks",
+      "slug": {
+        "_type": "slug",
+        "current": "courses-thanks"
+      },
+      "pageType": "thank-you",
+      "title": "Thank you",
+      "description": "You will hear when the first course opens.",
+      "blocks": [
+        {
+          "_key": "2fbb69a8e1a4",
+          "_type": "confirmationPanel",
+          "heading": "Thank you.",
+          "body": "You will hear from Dr. Himmer when the first course opens."
+        }
+      ],
+      "claims": [
+        {
+          "_key": "261830c7d399",
+          "text": "No factual claims on this page.",
+          "source": "None"
+        }
+      ],
+      "openItems": []
+    },
+    {
+      "_id": "page-courses",
+      "_type": "page",
+      "name": "Courses",
+      "slug": {
+        "_type": "slug",
+        "current": "courses"
+      },
+      "pageType": "info",
+      "title": "Courses | Dr. Richard P. Himmer",
+      "description": "Courses from Dr. Richard P. Himmer, taken at HimmerCenter.com.",
+      "blocks": [
+        {
+          "_key": "9d6d344a50c9",
+          "_type": "heroAction",
+          "eyebrow": "Courses",
+          "headline": "Six courses, one for each subject.",
+          "subhead": "Every course is taken at HimmerCenter.com. The first one is not open yet.",
+          "align": "center",
+          "backdrop": "layers",
+          "action_label": "Tell me when it opens",
+          "action_target": "#form",
+          "missing": [
+            "Richard to confirm the count and the wording. The outline calls HimmerCenter.com the catalog for all six courses."
+          ]
+        },
+        {
+          "_key": "b22b873db135",
+          "_type": "points",
+          "heading": "The subjects",
+          "across": true,
+          "items": [
+            {
+              "_key": "b1093b0796d0",
+              "title": "Retirement"
+            },
+            {
+              "_key": "3d73420fd3ff",
+              "title": "Life balance"
+            },
+            {
+              "_key": "10ea003b7d1c",
+              "title": "Marriage"
+            },
+            {
+              "_key": "72cea9cd665c",
+              "title": "Communication"
+            },
+            {
+              "_key": "718ca525824b",
+              "title": "Leadership"
+            },
+            {
+              "_key": "ac0ff0942b6e",
+              "title": "Sales"
+            }
+          ],
+          "missing": [
+            "The name of each course and one or two sentences about it. The outline says the courses are developed later.",
+            "Which course opens first, and when."
+          ]
+        },
+        {
+          "_key": "9ebee05840f7",
+          "_type": "inquiryForm",
+          "heading": "Tell me when the first course opens",
+          "fields": [
+            {
+              "_key": "7e74402f9b63",
+              "name": "name",
+              "label": "First name"
+            },
+            {
+              "_key": "4ac20ff3e083",
+              "name": "email",
+              "label": "Email address",
+              "kind": "email"
+            }
+          ],
+          "submit_label": "Tell me",
+          "note": "You will get one email when the first course opens.",
+          "thanks_page": "courses-thanks",
+          "missing": [
+            "This should feed the one email list, tagged for courses, once the email service is chosen.",
+            "The line under the button is draft wording for Richard to approve.",
+            "Once HimmerCenter.com is rebuilt, this page gets a button to the catalog, or the menu item goes straight there as the outline says."
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "_key": "14ec2735e91a",
+          "text": "Six courses, taken at HimmerCenter.com.",
+          "source": "Richard's outline: HimmerCenter.com is \"the catalog for all six courses\" and \"every course is taken here\"."
+        },
+        {
+          "_key": "e0c426de9df6",
+          "text": "The first course is not open yet.",
+          "source": "Richard's outline, Page 1: Home: the Courses section is left out until the first course is open."
+        },
+        {
+          "_key": "ab3a17740589",
+          "text": "The six subjects.",
+          "source": "Richard's outline, The six topics: the same six names are the categories in the course catalog."
+        }
+      ],
+      "openItems": [
+        "Courses: the outline sends this menu item straight to HimmerCenter.com. It stays on this site until that site is rebuilt, because the old one has no way back."
+      ]
+    },
+    {
+      "_id": "page-home",
+      "_type": "page",
+      "name": "Home",
+      "slug": {
+        "_type": "slug",
+        "current": "home"
+      },
+      "pageType": "home",
+      "title": "Dr. Richard P. Himmer",
+      "description": "Speaker, consultant and coach to teams and organizations, and author of six books on how people change.",
+      "blocks": [
+        {
+          "_key": "0def6c3e77be",
+          "_type": "heroAction",
+          "eyebrow": "Dr. Richard P. Himmer",
+          "headline": "You are not broken. You are buried.",
+          "subhead": "Dr. Richard P. Himmer is a speaker, consultant and coach to teams and organizations, and the author of six books on how people change.",
+          "align": "center",
+          "backdrop": "layers",
+          "image": {
+            "_type": "image",
+            "seedFile": "richard-portrait.jpg"
+          },
+          "image_alt": "Dr. Richard P. Himmer",
+          "paths": [
+            {
+              "_key": "6882d33bd968",
+              "title": "Speaking",
+              "body": "Keynotes and workshops.",
+              "link_label": "See the topics",
+              "link_target": "page:speaking"
+            },
+            {
+              "_key": "1c5ae2439e2f",
+              "title": "Consulting",
+              "body": "Training and coaching for teams and organizations.",
+              "link_label": "See services and fees",
+              "link_target": "page:consulting"
+            }
+          ]
+        },
+        {
+          "_key": "0856d0d45f4d",
+          "_type": "linkCards",
+          "heading": "What brings you here",
+          "columns": 3,
+          "items": [
+            {
+              "_key": "edd1278f5463",
+              "title": "Retirement",
+              "body": "The checklist nobody hands you.",
+              "link_label": "Go to Your Encore Years",
+              "link_target": "https://yourencoreyears.com"
+            },
+            {
+              "_key": "646cfc57a4a4",
+              "title": "Life balance",
+              "body": "For when you don't feel like yourself anymore.",
+              "link_label": "Go to IamPrewired.com",
+              "link_target": "https://iamprewired.com"
+            },
+            {
+              "_key": "110c69d7406f",
+              "title": "Marriage",
+              "body": "Why couples have one argument for thirty years.",
+              "link_label": "Go to IamPrewired.com",
+              "link_target": "https://iamprewired.com"
+            },
+            {
+              "_key": "c2a3bc3f3ced",
+              "title": "Communication",
+              "body": "Understanding, not agreement.",
+              "link_label": "Go to IamPrewired.com",
+              "link_target": "https://iamprewired.com"
+            },
+            {
+              "_key": "9e18f3ea4bbb",
+              "title": "Leadership",
+              "body": "Emotional intelligence for people who run things.",
+              "link_label": "Go to HimmerCenter.com",
+              "link_target": "https://himmercenter.com"
+            },
+            {
+              "_key": "a71b5324c54a",
+              "title": "Sales",
+              "body": "Every time you speak, you are in sales.",
+              "link_label": "Go to HimmerCenter.com",
+              "link_target": "https://himmercenter.com"
+            }
+          ],
+          "missing": [
+            "Richard is writing these (Slack, 2026-12-08). One sentence per topic, in his words. Only the life balance line is his example for this spot; the other five are borrowed from his talk titles on the Speaking page.",
+            "The marriage and communication cards should open The Same Fight and Found pages, which do not exist yet."
+          ]
+        },
+        {
+          "_key": "15caa73d58f9",
+          "_type": "titleList",
+          "heading": "The books",
+          "items": [
+            {
+              "_key": "3b26fd6ffaff",
+              "group": "Life balance",
+              "title": "Prewired",
+              "status": "Coming January 2027"
+            },
+            {
+              "_key": "4cc17293fe3a",
+              "group": "Marriage",
+              "title": "The Same Fight",
+              "status": "Coming February 2027"
+            },
+            {
+              "_key": "8cc23251ba0c",
+              "group": "Communication",
+              "title": "Found",
+              "status": "Coming March 2027"
+            },
+            {
+              "_key": "af85453be310",
+              "group": "Leadership",
+              "title": "Listen & Lead",
+              "status": "Available now, until 2.0 is out",
+              "cover_image": {
+                "_type": "image",
+                "seedFile": "cover-listen-and-lead-2.jpg"
+              },
+              "cover_alt": "Cover of Listen & Lead, 2nd edition"
+            },
+            {
+              "_key": "71a176f3a20f",
+              "group": "Leadership",
+              "title": "Listen & Lead 2.0",
+              "status": "Coming July 2027"
+            },
+            {
+              "_key": "2924456dfb92",
+              "group": "Leadership",
+              "title": "Models & Definitions",
+              "status": "For clients only"
+            },
+            {
+              "_key": "ea58d9df64ff",
+              "group": "Retirement",
+              "title": "Your Encore Years",
+              "status": "Available now",
+              "cover_image": {
+                "_type": "image",
+                "seedFile": "cover-your-encore-years.jpg"
+              },
+              "cover_alt": "Cover of Your Encore Years"
+            }
+          ],
+          "action_label": "See all the books",
+          "action_target": "page:books",
+          "missing": [
+            "Covers for Prewired, The Same Fight, Found, Listen & Lead 2.0 and Models & Definitions. Richard is sending them."
+          ]
+        },
+        {
+          "_key": "fbf7ad43b60a",
+          "_type": "prose",
+          "heading": "A short word from Dr. Himmer",
+          "body": [
+            "Three or four sentences of the October 2008 story go here, in Richard's own words, ending with a link to the About page."
+          ],
+          "missing": [
+            "The October 2008 story, three or four sentences. Richard agreed to write it (Slack, 2026-12-08)."
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "_key": "647aa1e153f6",
+          "text": "Speaker, consultant and coach to teams and organizations, and the author of six books on how people change.",
+          "source": "Richard's outline, Page 1: Home, Opening."
+        },
+        {
+          "_key": "bd1beb781a80",
+          "text": "Keynotes and workshops. Training and coaching for teams and organizations.",
+          "source": "Richard's outline, Page 1: Home, Work with Dr. Himmer."
+        },
+        {
+          "_key": "a5a4cc5982f4",
+          "text": "The six topic lines.",
+          "source": "Richard's outline: the life balance line from Page 1; the other five from the talk titles on Page 2: Speaking."
+        },
+        {
+          "_key": "a6d9f1fe06b2",
+          "text": "The six book titles and their topics.",
+          "source": "Titles, topics and status lines from Richard's outline, Page 4: Books, with both Listen & Lead editions shown until 2.0 is out (Sam, 2026-12-08)."
+        },
+        {
+          "_key": "44bc53045c26",
+          "text": "One idea, one question, one assignment, once a week. The list is never sold, and you can leave any time.",
+          "source": "Richard's outline, Page 5: Watch and Read, The promise."
+        }
+      ],
+      "openItems": [
+        "The weekly letter signup and the \"Get the weekly letter\" button at the top are off until the letter is set up (Richard, 2026-12-08).",
+        "Speaking and Consulting sit in the opening, not in a section of their own below it, so a visitor sees both starting points without scrolling. The outline has them as a separate section.",
+        "Left out on purpose, as the outline says: This week (the newest video) until the channel is running, and Courses until the first course is open."
+      ]
+    },
+    {
+      "_id": "page-letter-thanks",
+      "_type": "page",
+      "name": "Letter thanks",
+      "slug": {
+        "_type": "slug",
+        "current": "letter-thanks"
+      },
+      "pageType": "thank-you",
+      "title": "Thank you",
+      "description": "You are on the list for the weekly letter.",
+      "blocks": [
+        {
+          "_key": "cc8871e83e76",
+          "_type": "confirmationPanel",
+          "heading": "Thank you.",
+          "body": "You are on the list for the weekly letter.",
+          "missing": [
+            "What a new subscriber gets first, and when. Not decided until the email service is chosen."
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "_key": "9c64219045c7",
+          "text": "No factual claims on this page.",
+          "source": "None"
+        }
+      ],
+      "openItems": []
+    },
+    {
+      "_id": "page-speaking-thanks",
+      "_type": "page",
+      "name": "Speaking thanks",
+      "slug": {
+        "_type": "slug",
+        "current": "speaking-thanks"
+      },
+      "pageType": "thank-you",
+      "title": "Thank you",
+      "description": "Your inquiry has been sent.",
+      "blocks": [
+        {
+          "_key": "6e43e00df709",
+          "_type": "confirmationPanel",
+          "heading": "Thank you.",
+          "body": "Your inquiry is on its way to Dr. Himmer.",
+          "missing": [
+            "How soon an inquiry is answered, so this page can say so."
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "_key": "f7594bb68fd9",
+          "text": "No factual claims on this page.",
+          "source": "None"
+        }
+      ],
+      "openItems": []
+    },
+    {
+      "_id": "page-speaking",
+      "_type": "page",
+      "name": "Speaking",
+      "slug": {
+        "_type": "slug",
+        "current": "speaking"
+      },
+      "pageType": "info",
+      "title": "Speaking | Dr. Richard P. Himmer",
+      "description": "Keynotes and workshops on six subjects, with a form to ask about a date.",
+      "blocks": [
+        {
+          "_key": "735e92c5ed83",
+          "_type": "heroAction",
+          "eyebrow": "Speaking",
+          "headline": "Keynotes and workshops for teams and organizations.",
+          "subhead": "Six topics, one for each subject Dr. Richard P. Himmer writes about. Fees are quoted by event.",
+          "align": "center",
+          "backdrop": "layers",
+          "image": {
+            "_type": "image",
+            "seedFile": "richard-speaking.jpg"
+          },
+          "image_alt": "Dr. Richard P. Himmer speaking to a seated audience, with slides on two screens",
+          "action_label": "Ask about a date",
+          "action_target": "#form",
+          "missing": [
+            "The opening sentence: what an audience leaves with, in Richard's words. The line shown is a stand-in built from the home page.",
+            "A newer photo of Richard in front of a room. The one shown is an older picture (Sam, 2026-12-08); Richard to say whether it may be used.",
+            "A video of Richard speaking, one or two minutes. He has never been recorded (Richard, 2026-12-08), so nothing on the site says a visitor can watch a talk yet."
+          ]
+        },
+        {
+          "_key": "a1df9f6a1d4a",
+          "_type": "points",
+          "heading": "Topics",
+          "items": [
+            {
+              "_key": "794743c754ec",
+              "label": "Retirement",
+              "title": "The checklist nobody hands you"
+            },
+            {
+              "_key": "04f9a8b948da",
+              "label": "Life balance",
+              "title": "Who you were before you were useful"
+            },
+            {
+              "_key": "4b52b9526271",
+              "label": "Marriage",
+              "title": "Why couples have one argument for thirty years"
+            },
+            {
+              "_key": "fd38a64705e6",
+              "label": "Communication",
+              "title": "Understanding, not agreement"
+            },
+            {
+              "_key": "2ae93da1db3a",
+              "label": "Leadership",
+              "title": "Emotional intelligence for people who run things"
+            },
+            {
+              "_key": "422ea62af1fa",
+              "label": "Sales",
+              "title": "Every time you speak, you are in sales"
+            }
+          ],
+          "missing": [
+            "For each talk: three sentences on what it covers, and who it is for."
+          ]
+        },
+        {
+          "_key": "1f3fb6ba7cd8",
+          "_type": "prose",
+          "heading": "Where he has spoken",
+          "body": [
+            "A plain list of organizations and events goes here."
+          ],
+          "missing": [
+            "The list of organizations and events where Richard has spoken.",
+            "What organizers said: two or three comments with name and organization. The outline leaves this section out until there are real ones."
+          ]
+        },
+        {
+          "_key": "7a8d0c91f10e",
+          "_type": "points",
+          "heading": "For organizers",
+          "intro": "What you will be able to download from this page.",
+          "across": true,
+          "items": [
+            {
+              "_key": "53c70b9eb6f1",
+              "title": "Short bio"
+            },
+            {
+              "_key": "03c805c7cc5f",
+              "title": "Long bio"
+            },
+            {
+              "_key": "fae518ac1f22",
+              "title": "Headshot"
+            },
+            {
+              "_key": "3aed2ef6c0ff",
+              "title": "Spoken introduction",
+              "body": "To read aloud before he takes the stage."
+            },
+            {
+              "_key": "d424a1e1e4e7",
+              "title": "Room needs",
+              "body": "What Dr. Himmer needs in the room."
+            }
+          ],
+          "missing": [
+            "The five files: short bio, long bio, headshot, spoken introduction, and what he needs in the room. Each becomes a download link once supplied."
+          ]
+        },
+        {
+          "_key": "40778cf1e549",
+          "_type": "inquiryForm",
+          "heading": "Ask about a date",
+          "intro": "Fees are quoted by event. Tell Dr. Himmer about yours.",
+          "fields": [
+            {
+              "_key": "b99ba831e294",
+              "name": "name",
+              "label": "Your name"
+            },
+            {
+              "_key": "9b75b5efd2d6",
+              "name": "organization",
+              "label": "Organization"
+            },
+            {
+              "_key": "e964a4d75f08",
+              "name": "email",
+              "label": "Email address",
+              "kind": "email"
+            },
+            {
+              "_key": "0660ce315668",
+              "name": "event_date",
+              "label": "Event date"
+            },
+            {
+              "_key": "a9b1b77b1c6d",
+              "name": "audience",
+              "label": "Audience",
+              "hint": "Who will be in the room, and about how many."
+            },
+            {
+              "_key": "9f3c0ae73ff9",
+              "name": "in_mind",
+              "label": "What do you have in mind?",
+              "kind": "long"
+            }
+          ],
+          "submit_label": "Send",
+          "note": "Your details are used only to answer this inquiry.",
+          "thanks_page": "speaking-thanks",
+          "missing": [
+            "Where the inquiry is sent, and who answers it and how soon.",
+            "The outline lists five fields. Email address is added so there is a way to reply."
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "_key": "6e6e976f7fb1",
+          "text": "Keynotes and workshops, for teams and organizations.",
+          "source": "Richard's outline, Page 1: Home, Work with Dr. Himmer."
+        },
+        {
+          "_key": "139978cf335f",
+          "text": "The six talk titles and their subjects.",
+          "source": "Richard's outline, Page 2: Speaking, Topics."
+        },
+        {
+          "_key": "bc737db2c502",
+          "text": "Fees are quoted by event.",
+          "source": "Richard's outline, Page 3: Consulting: speaking fees are not posted; they are quoted by event through the Speaking page."
+        },
+        {
+          "_key": "1b91798b1c6e",
+          "text": "The five items for organizers.",
+          "source": "Richard's outline, Page 2: Speaking, For organizers."
+        }
+      ],
+      "openItems": [
+        "Speaking: no fee appears on this page, as the outline requires."
+      ]
+    },
+    {
+      "_id": "page-watch-and-read",
+      "_type": "page",
+      "name": "Watch and read",
+      "slug": {
+        "_type": "slug",
+        "current": "watch-and-read"
+      },
+      "pageType": "info",
+      "title": "Watch and Read | Dr. Richard P. Himmer",
+      "description": "The weekly video and letter from Dr. Richard P. Himmer.",
+      "blocks": [
+        {
+          "_key": "88d6cf35d940",
+          "_type": "heroAction",
+          "eyebrow": "Watch and Read",
+          "headline": "One idea, one question, one assignment, once a week.",
+          "subhead": "A short video and a written letter from Dr. Richard P. Himmer, every week.",
+          "align": "center",
+          "backdrop": "layers",
+          "action_label": "Get the weekly letter",
+          "action_target": "#form"
+        },
+        {
+          "_key": "a937086b5273",
+          "_type": "prose",
+          "heading": "This week",
+          "body": [
+            "The newest video goes here, with the written letter beneath it."
+          ],
+          "missing": [
+            "The first weekly video and its letter. The outline opens this page with four to six weeks already recorded.",
+            "The address of the YouTube channel."
+          ]
+        },
+        {
+          "_key": "5aaacaadc78e",
+          "_type": "optInForm",
+          "heading": "Get the weekly letter",
+          "submit_label": "Send me the letter",
+          "thanks_page": "letter-thanks"
+        },
+        {
+          "_key": "9ac770a08ba4",
+          "_type": "points",
+          "heading": "By topic",
+          "intro": "Six subjects, the same six as the playlists on the YouTube channel.",
+          "across": true,
+          "items": [
+            {
+              "_key": "ed5ec92c1323",
+              "title": "Retirement"
+            },
+            {
+              "_key": "b5bd7bbc54bb",
+              "title": "Life balance"
+            },
+            {
+              "_key": "5251c2fb29df",
+              "title": "Marriage"
+            },
+            {
+              "_key": "5bf452f08caf",
+              "title": "Communication"
+            },
+            {
+              "_key": "27944938ad21",
+              "title": "Leadership"
+            },
+            {
+              "_key": "55b359f3c151",
+              "title": "Sales"
+            }
+          ],
+          "missing": [
+            "Each topic becomes a link that filters the archive, once there are weeks to filter."
+          ]
+        },
+        {
+          "_key": "7a6937131ece",
+          "_type": "prose",
+          "heading": "The archive",
+          "body": [
+            "Every past week goes here, newest first. Each week gets its own page with the video, the letter, and a link to that topic's site."
+          ],
+          "missing": [
+            "The archive fills as the weeks are published. It also needs a way for Richard to add a week himself, without code."
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "_key": "0431173085c1",
+          "text": "One idea, one question, one assignment, once a week. The list is never sold, and you can leave any time.",
+          "source": "Richard's outline, Page 5: Watch and Read, The promise."
+        },
+        {
+          "_key": "7f138d67d915",
+          "text": "A weekly video and a written letter.",
+          "source": "Richard's outline, Page 5: Watch and Read, This week."
+        },
+        {
+          "_key": "5ea985368f2a",
+          "text": "The six topics match the six playlists on the YouTube channel.",
+          "source": "Richard's outline, Page 5: Watch and Read, By topic."
+        }
+      ],
+      "openItems": [
+        "Watch and Read: the outline holds this page back until the channel is running. It is built now so Richard can see it."
+      ]
+    }
+  ]
+}
